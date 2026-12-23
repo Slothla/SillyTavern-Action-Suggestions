@@ -1,0 +1,13 @@
+{
+    "display_name": "行动推荐（SlothTale）",
+    "loading_order": 100,
+    "requires": [],
+    "optional": [],
+    "js": "index.js",
+    "css": "style.css",
+    "author": "SlothTale",
+    "version": "0.1.0",
+    "homePage": "https://slothtale.com",
+    "auto_update": false,
+    "generate_interceptor": "slothActionSuggestionsInterceptor"
+}

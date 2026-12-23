@@ -1,0 +1,33 @@
+.sloth-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-top: 8px;
+}
+
+.sloth-actions .sloth-action {
+    width: auto;
+    max-width: 100%;
+    margin: 0;
+    padding: 4px 10px;
+    text-align: left;
+    white-space: normal;
+    line-height: 1.4;
+    font-size: calc(var(--mainFontSize) * 0.9);
+}
+
+.sloth-actions-settings textarea {
+    width: 100%;
+}
+
+.sloth-actions-settings .sloth-actions-help,
+.sloth-actions-settings .sloth-actions-label {
+    display: block;
+    margin: 6px 0 4px;
+}
+
+.sloth-actions-settings #sloth_actions_reset {
+    width: fit-content;
+    white-space: nowrap;
+    padding: 4px 12px;
+}
